@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Weather</h1>
+        <p class="subtitle">Check the weather in your city</p>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search city...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div class="weather-card">
+
+            <div class="weather-main">
+                <div>
+                    <h2 class="city">Kozhikode</h2>
+                    <h1 class="temperature">--°</h1>
+                    <p class="description">Loading weather...</p>
+                </div>
+
+                <div class="weather-icon">🌤️</div>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <p>Humidity</p>
+                    <h3>--%</h3>
+                </div>
+
+                <div class="detail">
+                    <p>Wind Speed</p>
+                    <h3>-- km/h</h3>
+                </div>
+
+                <div class="detail">
+                    <p>Feels Like</p>
+                    <h3>--°</h3>
+                </div>
+
+            </div>
+
+            <div class="forecast">
+                <h3>7-Day Forecast</h3>
+                <div class="forecast-list" id="forecastList"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
